@@ -1,0 +1,5 @@
+#!/bin/sh
+
+bgfile=$(find "$HOME"/Pictures/bg/* | shuf -n 1)
+
+xwallpaper --zoom $bgfile
